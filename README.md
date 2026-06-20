@@ -1,9 +1,20 @@
 # Music Genre Intelligence and Song Longevity Prediction in Spotify Indonesia Daily Chart 
 
-Project ini merupakan aplikasi analisis dan prediksi ketahanan lagu pada Spotify Indonesia Daily Chart. Aplikasi dibuat menggunakan Python, Streamlit, dan model Machine Learning untuk menganalisis lagu berdasarkan label industri, genre musik, mood lagu, serta metrik performa chart.
+## Latar Belakang Project
+Spotify Indonesia Daily Chart pada website kworb.net merupakan salah satu indikator yang dapat digunakan untuk melihat pola konsumsi musik masyarakat Indonesia dari waktu ke waktu. Dalam beberapa tahun terakhir, lagu-lagu KPOP dan Indonesian Pop secara konsisten mendominasi chart harian Spotify Indonesia.
 
+Meskipun demikian, popularitas lagu tidak selalu identik dengan total akumulasi stream, tetapi juga faktor ketahanan atau longevity sebuah lagu selama di chart juga merupakan faktor yang penting. Beberapa lagu mampu bertahan selama ratusan hari, sementara lagu lainnya mengalami penurunan performa dalam waktu yang relatif singkat.
+
+Project ini dikembangkan untuk menganalisis hubungan antara label industri musik, genre musik, mood lagu, serta metrik performa chart terhadap ketahanan lagu (song longevity) pada Spotify Indonesia Daily Chart. Selain melakukan analisis data, project ini juga membangun model Machine Learning untuk memprediksi kategori longevity lagu berdasarkan karakteristik performanya.
+
+## Tujuan Project
+1. Menganalisis karakteristik lagu KPOP dan Indonesian Pop yang berhasil masuk Spotify Indonesia Daily Chart.
+2. Mengidentifikasi genre musik yang memiliki ketahanan chart paling tinggi berdasarkan metrik Days.
+3. Mengelompokkan lagu ke dalam kategori Jangka Pendek, Jangka Menengah, dan Jangka Panjang menggunakan pendekatan tertile.
+4. Membangun model Machine Learning yang mampu memprediksi kategori longevity lagu berdasarkan karakteristik performanya.
+5. Menyediakan dashboard interaktif untuk eksplorasi data dan simulasi prediksi menggunakan streamlit.
+   
 ## Cara Menjalankan Project
-
 1. Membuat Environment Python
 
 Buka Anaconda Prompt, lalu buat environment baru dengan Python 3.10 agar library yang digunakan lebih stabil.
