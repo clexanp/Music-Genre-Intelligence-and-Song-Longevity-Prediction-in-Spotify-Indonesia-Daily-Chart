@@ -90,5 +90,3 @@ Setelah perintah dijalankan, aplikasi akan terbuka otomatis di browser. Jika tid
 ```text
 http://localhost:8501
 ```
-
-File-file tersebut dibuat agar proses analisis lebih mudah diaudit dan dijelaskan saat portfolio presentation.
