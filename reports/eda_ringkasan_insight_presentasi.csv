@@ -1,0 +1,10 @@
+Insight EDA
+Dataset final berisi 50 lagu dengan komposisi seimbang: 25 KPOP dan 25 Indonesian Pop.
+"KPOP dan Indonesian Pop diperlakukan sebagai label industri, bukan genre musik."
+"Indonesian Pop pada dataset ini banyak muncul pada Pop Ballad, Folk Pop, Indie Pop, dan Pop Rock."
+"KPOP pada dataset ini banyak muncul pada Dance Pop, R&B Pop, Hip-Hop Pop, dan Disco Pop."
+"Genre dengan median longevity tertinggi adalah Pop dengan median 1,210 hari."
+"Genre dengan total stream terbesar adalah Pop Ballad dengan total 2,152,459,876 stream."
+"Peak stream tinggi tidak selalu menjamin lagu bertahan lama di chart, sehingga longevity lebih tepat dianalisis melalui Days."
+Outlier tidak langsung dihapus karena lagu dengan performa ekstrem justru penting untuk memahami fenomena musik digital.
+Target machine learning dibuat dari Days menggunakan tertile agar pembagian kelas lebih objektif dan tidak berdasarkan batas manual.

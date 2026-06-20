@@ -1,0 +1,25 @@
+{
+  "accuracy": 0.8461538461538461,
+  "f1_macro": 0.8387445887445888,
+  "best_params": {
+    "model__max_depth": 3,
+    "model__min_samples_split": 2,
+    "model__n_estimators": 100
+  },
+  "features": [
+    "Genre_Group",
+    "Industry_Label",
+    "Music_Genre",
+    "Mood_Class",
+    "T10",
+    "Peak_Rank",
+    "Peak_Count",
+    "PkStreams",
+    "Total"
+  ],
+  "target": "Longevity_Target",
+  "threshold": {
+    "T1": 279.6666666666666,
+    "T2": 611.9999999999999
+  }
+}

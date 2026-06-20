@@ -1,0 +1,51 @@
+No,Artis,Judul Lagu,Label Industri,Genre Musik,Subgenre,Mood,Sumber Mood,Hari di Chart,Hari Top 10,Ranking Terbaik,Jumlah Mencapai Peak,Peak Stream Harian,Total Stream
+1,Pamungkas,To the Bone,Indonesian Pop,Pop,Romantic Pop,Senang,audio_mood_reference,1274,238,1,80,750272,208336600
+2,Feby Putri,Runtuh,Indonesian Pop,Pop Ballad,Emotional Ballad,Galau/Sedih,audio_mood_reference,617,434,1,4,596645,205823463
+3,Tulus,Hati-Hati di Jalan,Indonesian Pop,Pop Ballad,Melancholic Pop,Tenang/Calm,audio_mood_reference,473,260,1,89,1461480,201124998
+4,Nadin Amizah,Bertaut,Indonesian Pop,Indie Pop,Folk-influenced Pop,Galau/Sedih,audio_mood_reference,1116,169,1,40,380554,191139969
+5,Tulus,Monokrom,Indonesian Pop,Pop Ballad,Soulful Pop,Galau/Sedih,audio_mood_reference,2378,0,12,0,421746,182870661
+6,Mahalini,Sisa Rasa,Indonesian Pop,Pop Ballad,Vocal Pop,Galau/Sedih,audio_mood_reference,602,314,3,17,459814,170964639
+7,Virgoun,Selamat (Selamat Tinggal),Indonesian Pop,Pop Ballad,Emotional Pop,Galau/Sedih,audio_mood_reference,1425,3,8,0,498743,169096253
+8,Juicy Luicy,Lantas,Indonesian Pop,Pop Ballad,Melancholic Pop,Galau/Sedih,audio_mood_reference,867,78,2,1,431137,168288207
+9,Hindia,Secukupnya,Indonesian Pop,Alternative Pop,Indie Alternative,Senang,audio_mood_reference,1368,120,1,26,337937,146286246
+10,Raim Laode,Komang,Indonesian Pop,Folk Pop,Acoustic Pop,Galau/Sedih,audio_mood_reference,127,125,1,64,1780047,144877159
+11,Mahalini,Melawan Restu,Indonesian Pop,Pop Ballad,Vocal Pop,Galau/Sedih,audio_mood_reference,772,41,8,0,235704,141822051
+12,Mahalini,Sial,Indonesian Pop,Pop Ballad,Vocal Pop,Galau/Sedih,audio_mood_reference,142,137,1,19,1499583,139560654
+13,Last Child,Duka,Indonesian Pop,Pop Rock,Emotional Rock,Energik,audio_mood_reference,708,1,10,0,489988,133177590
+14,Lyodra,Pesan Terakhir,Indonesian Pop,Pop Ballad,Vocal Pop,Galau/Sedih,audio_mood_reference,699,156,3,14,352521,132471246
+15,Fabio Asher,Rumah Singgah,Indonesian Pop,Pop Ballad,Emotional Pop,Galau/Sedih,audio_mood_reference,409,131,2,2,413070,127812607
+16,Hindia,Rumah Ke Rumah,Indonesian Pop,Indie Pop,Alternative Pop,Tenang/Calm,audio_mood_reference,1297,0,23,0,261420,127163475
+17,Anggi Marito,Tak Segampang Itu,Indonesian Pop,Pop Ballad,Vocal Pop,Galau/Sedih,audio_mood_reference,165,105,1,52,1587709,121904719
+18,Tiara Andini,Merasa Indah,Indonesian Pop,Pop Ballad,Vocal Pop,Galau/Sedih,audio_mood_reference,541,120,1,24,350781,120990470
+19,Mahalini,Kisah Sempurna,Indonesian Pop,Pop Ballad,Vocal Pop,Galau/Sedih,audio_mood_reference,423,130,4,0,396320,118123262
+20,Soegi Bornean,Asmalibrasi,Indonesian Pop,Folk Pop,Indie Folk Pop,Galau/Sedih,audio_mood_reference,343,132,1,1,470515,116328331
+21,Hindia,Evaluasi,Indonesian Pop,Alternative Pop,Indie Alternative,Energik,audio_mood_reference,573,115,1,40,501786,115846628
+22,Payung Teduh,Untuk Perempuan Yang Sedang Di Pelukan,Indonesian Pop,Folk Pop,Indie Folk,Galau/Sedih,audio_mood_reference,2634,0,21,0,164279,112936386
+23,Fiersa Besari,Waktu Yang Salah,Indonesian Pop,Folk Pop,Acoustic Pop,Galau/Sedih,audio_mood_reference,1256,190,1,8,179420,112116838
+24,Pamungkas,One Only,Indonesian Pop,Pop,Romantic Pop,Galau/Sedih,audio_mood_reference,1145,117,4,0,202067,111938530
+25,Pamungkas,I Love You but I'm Letting Go,Indonesian Pop,Pop Ballad,Melancholic Pop,Galau/Sedih,audio_mood_reference,1427,0,16,0,152404,110999427
+26,BTS,Boy With Luv,KPOP,Dance Pop,Funk Pop,Senang,audio_mood_reference,902,97,1,4,378931,68809372
+27,BTS,Dynamite,KPOP,Disco Pop,Retro Pop,Senang,audio_mood_reference,573,138,1,39,590291,64710634
+28,NewJeans,Ditto,KPOP,Alternative R&B,Baltimore Club,Energik,audio_mood_reference,182,64,2,14,531033,62821176
+29,NewJeans,OMG,KPOP,R&B Pop,Hip-Hop Soul,Senang,audio_mood_reference,168,20,8,0,455364,56223312
+30,BLACKPINK,Pink Venom,KPOP,Hip-Hop Pop,Dance Pop,Senang,audio_mood_reference,259,39,1,2,511721,47522309
+31,BLACKPINK,Shut Down,KPOP,Hip-Hop Pop,Classical Hip-Hop,Senang,audio_mood_reference,272,19,2,1,447260,46491883
+32,Red Velvet,Psycho,KPOP,R&B Pop,Dark Pop,Galau/Sedih,audio_mood_reference,635,50,2,1,338018,44864240
+33,BTS,Butter,KPOP,Dance Pop,Disco Pop,Senang,audio_mood_reference,389,59,1,17,637946,42028675
+34,NewJeans,Hype Boy,KPOP,R&B Pop,Jersey Club Pop,Senang,audio_mood_reference,291,0,24,0,225183,40918955
+35,BLACKPINK,How You Like That,KPOP,Hip-Hop Pop,EDM Pop,Energik,audio_mood_reference,391,107,1,22,568250,40896662
+36,BTS,Life Goes On,KPOP,Pop Ballad,Soft Pop,Senang,audio_mood_reference,468,69,1,15,525534,40607219
+37,JENNIE,SOLO,KPOP,Hip-Hop Pop,Dance Pop,Senang,audio_mood_reference,436,142,1,75,228956,35214395
+38,BLACKPINK,Tally,KPOP,Pop Rock,Alternative Pop Rock,Energik,audio_mood_reference,120,0,15,0,392481,32433234
+39,BTS,Permission to Dance,KPOP,Dance Pop,Feel-good Pop,Tenang/Calm,audio_mood_reference,294,29,1,4,526615,31265186
+40,JISOO,FLOWER,KPOP,Dance Pop,Electropop,Galau/Sedih,audio_mood_reference,80,10,6,0,573137,31101999
+41,BLACKPINK,Kill This Love,KPOP,EDM Pop,Brass Trap Pop,Energik,audio_mood_reference,389,67,1,7,477163,29769221
+42,LISA,MONEY,KPOP,Hip-Hop Pop,Dance Pop,Energik,audio_mood_reference,236,48,5,0,268708,29577573
+43,BLACKPINK,Ice Cream,KPOP,Dance Pop,Bubblegum Pop,Senang,audio_mood_reference,268,68,1,3,373607,27260590
+44,BLACKPINK,Lovesick Girls,KPOP,Dance Pop,EDM Pop,Energik,audio_mood_reference,274,40,1,22,469986,24724844
+45,IU,eight(Prod.&Feat. SUGA of BTS),KPOP,Pop Rock,Alternative Pop,Senang,audio_mood_reference,392,17,1,4,259371,23873164
+46,ENHYPEN,Polaroid Love,KPOP,R&B Pop,Soft Pop,Senang,audio_mood_reference,205,0,15,0,182176,20997346
+47,IVE,ELEVEN,KPOP,Dance Pop,Electropop,Senang,audio_mood_reference,221,0,14,0,177839,19963976
+48,IVE,LOVE DIVE,KPOP,Dance Pop,Electropop,Senang,audio_mood_reference,204,0,16,0,194393,19810011
+49,NewJeans,Attention,KPOP,R&B Pop,Y2K Pop,Senang,audio_mood_reference,193,0,47,0,161238,19752122
+50,IVE,After LIKE,KPOP,Disco Pop,Dance Pop,Senang,audio_mood_reference,161,0,34,0,213086,19161058

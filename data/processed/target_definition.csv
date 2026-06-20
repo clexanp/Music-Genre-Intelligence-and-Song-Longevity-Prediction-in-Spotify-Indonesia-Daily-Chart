@@ -1,0 +1,6 @@
+Metric,Value,Explanation
+T1,279.67,"Quantile 33,33% dari kolom Days, digunakan sebagai batas Jangka Pendek menuju Jangka Menengah."
+T2,612.0,"Quantile 66,67% dari kolom Days, digunakan sebagai batas Jangka Menengah menuju Jangka Panjang."
+Jangka Pendek,Days < T1,Lagu berada pada kelompok bawah distribusi Days.
+Jangka Menengah,T1 <= Days < T2,Lagu berada pada kelompok tengah distribusi Days.
+Jangka Panjang,Days >= T2,Lagu berada pada kelompok atas distribusi Days.
