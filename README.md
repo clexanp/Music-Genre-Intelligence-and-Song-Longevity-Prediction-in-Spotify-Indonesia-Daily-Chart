@@ -1,4 +1,4 @@
-Music Genre Intelligence and Song Longevity Prediction in Spotify Indonesia Daily Chart 
+## Music Genre Intelligence and Song Longevity Prediction in Spotify Indonesia Daily Chart 
 
 Project ini merupakan aplikasi analisis dan prediksi ketahanan lagu pada Spotify Indonesia Daily Chart. Aplikasi dibuat menggunakan Python, Streamlit, dan model Machine Learning untuk menganalisis lagu berdasarkan label industri, genre musik, mood lagu, serta metrik performa chart.
 
